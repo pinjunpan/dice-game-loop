@@ -31,3 +31,16 @@ for (let i = 1; i <= 10; i++) {
 console.log('--- 結果 ---')
 console.log(`虎哥贏 ${tigerWinCount} 局`)
 console.log(`熊弟贏 ${bearWinCount} 局`)
+
+function getResult(tigerWinCount, bearWinCount) {
+  // 宣布最終勝利者
+  if (tigerWinCount > bearWinCount) {
+    console.log(finalTigerWinMsg)
+  } else if (bearWinCount > tigerWinCount) {
+    console.log(finalBearWinMsg)
+  } else {
+    console.log(drawMsg)
+  }
+}
+
+getResult(tigerWinCount, bearWinCount)
